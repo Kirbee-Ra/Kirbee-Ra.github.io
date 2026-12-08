@@ -95,7 +95,6 @@
   font-size: 1.2rem;
 }
 .wiki-tagline { padding-left: 1.75rem; border-left: 1px solid var(--wiki-line); color: var(--wiki-muted); font-size: .875rem; }
-.wiki-github { margin-left: auto; font-size: .875rem; text-decoration: none; }
 .wiki-mobile-actions { display: none; }
 
 .wiki-shell {
@@ -120,8 +119,6 @@
   overflow-y: auto;
   scrollbar-width: thin;
 }
-.wiki-sidebar-footer { margin-top: 1.75rem; padding: 1rem .5rem 0; border-top: 1px solid var(--wiki-line); font-size: .8125rem; }
-.wiki-sidebar-footer a { color: var(--wiki-muted); text-decoration: none; }
 .wiki-navigation { margin-top: 1.5rem; font-size: .875rem; line-height: 1.65; }
 .wiki-nav-home, .wiki-nav-secondary > a { display: block; padding: .55rem .65rem; text-decoration: none; border-radius: .3rem; }
 .wiki-navigation a:hover { background: var(--wiki-hover); }
@@ -171,7 +168,6 @@
 .wiki-content mjx-container[display="true"], .wiki-content .MathJax_Display { display: block; max-width: 100%; overflow-x: auto; overflow-y: hidden; padding: .3rem 0; }
 .wiki-content .footnotes { color: var(--wiki-muted); font-size: .875rem; }
 .wiki-document-footer { float: none; position: static; width: auto; display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--wiki-line); color: var(--wiki-muted); font-size: .8125rem; }
-.wiki-document-footer a { text-decoration: none; }
 
 .wiki-outline { grid-area: toc; min-width: 0; position: sticky; top: calc(var(--wiki-topbar-height) + 1.6rem); }
 .wiki-toc summary { color: var(--wiki-ink); font-size: .875rem; font-weight: 600; cursor: pointer; }
@@ -211,7 +207,7 @@
   :root { --wiki-topbar-height: 4rem; }
   .wiki-topbar { padding: .75rem 1rem; gap: .75rem; min-height: var(--wiki-topbar-height); }
   .wiki-brand { font-size: 1rem; }
-  .wiki-tagline, .wiki-github { display: none; }
+  .wiki-tagline { display: none; }
   .wiki-enhanced .wiki-mobile-actions { display: flex; align-items: center; gap: .4rem; margin-left: auto; }
   .wiki-mobile-actions button { min-height: 2.5rem; padding: .35rem .6rem; border: 1px solid var(--wiki-line); border-radius: .4rem; background: var(--wiki-paper); color: var(--wiki-ink); font-size: .875rem; }
   .wiki-shell { grid-template-columns: minmax(0, 1fr); grid-template-areas: "nav" "toc" "main"; padding: 1.25rem 1.1rem 2.5rem; row-gap: 1rem; }
