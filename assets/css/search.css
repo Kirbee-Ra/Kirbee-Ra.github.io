@@ -1,0 +1,115 @@
+.wiki-search {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e5e5e5;
+  text-align: left;
+}
+
+.wiki-search__label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #333;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.wiki-search__controls {
+  display: flex;
+  gap: 0.375rem;
+}
+
+.wiki-search__input {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0.625rem;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  background: #fff;
+  color: #222;
+  font: inherit;
+  font-size: 1rem;
+}
+
+.wiki-search__clear,
+.wiki-search__retry {
+  min-height: 44px;
+  padding: 0.5rem;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  background: #f6f6f6;
+  color: #333;
+  font: inherit;
+  font-size: 0.875rem;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.wiki-search__input:focus-visible,
+.wiki-search__clear:focus-visible,
+.wiki-search__retry:focus-visible,
+.wiki-search__link:focus-visible {
+  outline: 2px solid #267cb9;
+  outline-offset: 2px;
+}
+
+.wiki-search__status {
+  margin: 0.625rem 0;
+  color: #555;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.wiki-search__results {
+  box-sizing: border-box;
+  max-height: min(55vh, 30rem);
+  margin: 0.75rem 0 0;
+  padding: 0 0.375rem;
+  overflow-y: auto;
+  list-style: none;
+  overscroll-behavior: contain;
+}
+
+.wiki-search__result {
+  margin: 0;
+  padding: 0.75rem 0;
+  border-top: 1px solid #e5e5e5;
+  overflow-wrap: anywhere;
+}
+
+.wiki-search__link {
+  display: inline-block;
+  padding: 0.125rem 0;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.wiki-search__snippet {
+  margin: 0.375rem 0 0;
+  color: #555;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.wiki-search mark {
+  padding: 0;
+  background: #fff0ad;
+  color: inherit;
+}
+
+.wiki-search [hidden] {
+  display: none;
+}
+
+@media screen and (max-width: 960px) {
+  .site-header {
+    padding-right: 0;
+  }
+
+  .wiki-search {
+    max-width: 38rem;
+    margin-bottom: 1.5rem;
+  }
+}
