@@ -1,0 +1,28 @@
+---
+layout: null
+permalink: /search.json
+search: false
+---
+[
+{%- assign separator = "" -%}
+{%- assign pages = site.pages | sort: "url" -%}
+{%- for document in pages -%}
+  {%- assign extension = document.path | split: "." | last | downcase -%}
+  {%- if document.search != false -%}
+    {%- if extension == "md" or extension == "markdown" or extension == "html" -%}
+      {%- assign fallback_title = document.name | split: "." | first -%}
+      {%- assign title = document.title | default: fallback_title -%}
+      {%- if document.url == "/" -%}
+        {%- assign title = site.title | default: "위키 홈" -%}
+      {%- endif -%}
+      {{- separator -}}
+      {
+        "title": {{ title | jsonify }},
+        "url": {{ document.url | relative_url | jsonify }},
+        "content": {{ document.content | markdownify | strip_html | jsonify }}
+      }
+      {%- assign separator = "," -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+]
