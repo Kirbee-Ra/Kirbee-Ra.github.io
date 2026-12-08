@@ -109,39 +109,46 @@ AI 연산 장치는 큰 전류를 요구하며, 연산 상태에 따라 부하�
 
 ### DC–DC 변환 {#dc-dc-변환}
 
-직류 전원을 다른 크기의 직류 전원으로 변환합니다. 출력 전압을 일정하게 유지하는 원리와 선형·스위칭 방식의 차이를 살펴본 뒤, 개별 컨버터 회로를 다룹니다.
+직류 전원을 다른 크기의 직류 전원으로 변환합니다. 전압 레귤레이션과 선형·스위칭 방식의 차이, 공통 동작 원리를 살펴본 뒤 개별 컨버터 회로를 다룹니다.
 
-- [전압 레귤레이션](./VoltageRegulation.md)
-- [선형 레귤레이터](./LinearRegulator.md)
-- [스위칭 레귤레이터(컨버터)](./Converter.md)
-- [SMPS](./SMPS.md)
+#### 기본 개념과 공통 동작 원리
+
+- [전압 레귤레이션](./DC-DC/VoltageRegulation.md)
+- [선형 레귤레이터](./DC-DC/LinearRegulator.md)
+- [스위칭 레귤레이터](./DC-DC/SwitchingRegulator.md)
+- [PWM과 듀티비](./DC-DC/PWM.md)
+- [정상상태 해석](./DC-DC/SteadyStateAnalysis.md)
+- [컨버터의 동작 모드](./DC-DC/OperationModes.md)
+- [SMPS](./DC-DC/SMPS.md)
 
 #### 비절연형 컨버터
 
 입력단과 출력단 사이에 전기적 절연을 제공하지 않는 컨버터입니다.
 
-- [벅 컨버터](./BuckConverter.md)
-- [부스트 컨버터]
-- [벅-부스트 컨버터]
-- [세픽]
-- [척 컨버터]
+- [벅 컨버터](./DC-DC/BuckConverter.md)
+- [부스트 컨버터](./DC-DC/BoostConverter.md)
+- [반전형 벅–부스트 컨버터](./DC-DC/BuckBoostConverter.md)
+- [Ćuk 컨버터](./DC-DC/CukConverter.md)
+- [SEPIC](./DC-DC/SEPIC.md)
 
 #### 절연형 컨버터
 
-입력단과 출력단 사이에 전기적 절연을 제공하는 컨버터입니다.
+입력단과 출력단 사이에 전기적 절연을 제공하는 컨버터입니다. 공통 원리를 먼저 살펴본 뒤 개별 회로의 전력 전달과 자기 소자의 동작을 구분합니다.
 
-- [플라이백 컨버터](./FlybackConverter.md)
-- [포워드 컨버터]
-- [풀-브릿지 컨버터]
-- [하프-브릿지 컨버터]
-- [푸쉬-풀 컨버터]
-- [DAB 컨버터]
+- [절연형 컨버터의 공통 원리](./DC-DC/IsolatedConverterBasics.md)
+- [플라이백 컨버터](./DC-DC/FlybackConverter.md)
+- [포워드 컨버터](./DC-DC/ForwardConverter.md)
+- [푸시풀 컨버터](./DC-DC/PushPullConverter.md)
+- [하프브리지 컨버터](./DC-DC/HalfBridgeConverter.md)
+- [풀브리지 컨버터](./DC-DC/FullBridgeConverter.md)
+- [DAB 컨버터](./DC-DC/DABConverter.md)
 
-#### 공진 동작을 이용하는 컨버터 {#공진형-컨버터}
+#### 공진형 컨버터 {#공진형-컨버터}
 
-공진형 컨버터는 공진 현상을 이용한다는 동작 원리에 따른 분류입니다. 위의 절연 여부에 따른 분류와는 기준이 다르므로, 개별 회로의 절연 여부와 공진 동작을 구분하여 살펴봅니다.
+공진형은 공진 현상을 이용한다는 동작 원리에 따른 분류이며, 위의 절연 여부에 따른 분류와는 기준이 다릅니다. SRC와 PRC는 기본 원리 문서에서 함께 다룹니다.
 
-- [공진형 컨버터](./ResonantConverter.md)
+- [공진형 컨버터의 기본 원리](./DC-DC/ResonantConverter.md)
+- [LLC 공진형 컨버터](./DC-DC/LLCConverter.md)
 
 ### AC–DC 변환 {#ac-dc-변환}
 
