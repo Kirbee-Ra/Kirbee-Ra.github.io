@@ -1,0 +1,93 @@
+groups:
+  - title: 전자공학
+    expanded: true
+    items:
+      - title: 전자공학 목차
+        url: /EE/ElectricalEngineering.html
+      - title: 회로이론
+        url: /EE/CircuitTheory/CircuitTheory.html
+      - title: 제어공학
+        url: /EE/ControlEngineering/ControlEngineering.html
+      - title: 전력전자
+        url: /EE/PowerElectronics/PowerElectronics.html
+  - title: 기본 개념과 공통 동작 원리
+    items:
+      - title: 전압 레귤레이션
+        url: /EE/PowerElectronics/DC-DC/VoltageRegulation.html
+      - title: 선형 레귤레이터
+        url: /EE/PowerElectronics/DC-DC/LinearRegulator.html
+      - title: 스위칭 레귤레이터
+        url: /EE/PowerElectronics/DC-DC/SwitchingRegulator.html
+      - title: PWM과 듀티비
+        url: /EE/PowerElectronics/DC-DC/PWM.html
+      - title: 정상상태 해석
+        url: /EE/PowerElectronics/DC-DC/SteadyStateAnalysis.html
+      - title: 컨버터의 동작 모드
+        url: /EE/PowerElectronics/DC-DC/OperationModes.html
+      - title: SMPS
+        url: /EE/PowerElectronics/DC-DC/SMPS.html
+  - title: 비절연형 컨버터
+    items:
+      - title: 벅 컨버터
+        url: /EE/PowerElectronics/DC-DC/BuckConverter.html
+      - title: 부스트 컨버터
+        url: /EE/PowerElectronics/DC-DC/BoostConverter.html
+      - title: 반전형 벅–부스트 컨버터
+        url: /EE/PowerElectronics/DC-DC/BuckBoostConverter.html
+      - title: Ćuk 컨버터
+        url: /EE/PowerElectronics/DC-DC/CukConverter.html
+      - title: SEPIC
+        url: /EE/PowerElectronics/DC-DC/SEPIC.html
+  - title: 절연형 컨버터
+    items:
+      - title: 절연형 컨버터의 공통 원리
+        url: /EE/PowerElectronics/DC-DC/IsolatedConverterBasics.html
+      - title: 플라이백 컨버터
+        url: /EE/PowerElectronics/DC-DC/FlybackConverter.html
+      - title: 포워드 컨버터
+        url: /EE/PowerElectronics/DC-DC/ForwardConverter.html
+      - title: 푸시풀 컨버터
+        url: /EE/PowerElectronics/DC-DC/PushPullConverter.html
+      - title: 하프브리지 컨버터
+        url: /EE/PowerElectronics/DC-DC/HalfBridgeConverter.html
+      - title: 풀브리지 컨버터
+        url: /EE/PowerElectronics/DC-DC/FullBridgeConverter.html
+      - title: DAB 컨버터
+        url: /EE/PowerElectronics/DC-DC/DABConverter.html
+  - title: 공진형 컨버터
+    items:
+      - title: 공진형 컨버터의 기본 원리
+        url: /EE/PowerElectronics/DC-DC/ResonantConverter.html
+      - title: LLC 공진형 컨버터
+        url: /EE/PowerElectronics/DC-DC/LLCConverter.html
+  - title: 모델링과 제어
+    items:
+      - title: 컨버터 모델링
+        url: /EE/PowerElectronics/ConverterModeling.html
+      - title: 컨버터의 평균화 모델
+        url: /EE/PowerElectronics/AveragedModel.html
+      - title: 컨버터의 소신호 모델
+        url: /EE/PowerElectronics/ConverterSmallSignalModel.html
+      - title: 파워 스테이지의 전달 함수
+        url: /EE/PowerElectronics/ConverterTransferFunction.html
+      - title: 컨버터의 전압 모드 제어
+        url: /EE/PowerElectronics/ConverterVMC.html
+      - title: 컨버터의 전류 모드 제어
+        url: /EE/PowerElectronics/ConverterCMC.html
+  - title: 다른 분야
+    items:
+      - title: 물리학
+        url: /PHY/Physics.html
+      - title: 기초수학
+        url: /MTH/BasicMathematics.html
+      - title: 논문 공부
+        url: /Papers/PaperReview.html
+general:
+  - title: 국문 용어
+    url: /terminology/KIndex.html
+  - title: 영문 용어
+    url: /terminology/EIndex.html
+  - title: 표기법
+    url: /Notation/Quantity.html
+  - title: 참고 문헌
+    url: /Reference/Reference.html
